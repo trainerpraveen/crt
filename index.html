@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praveen Choudhary | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; 
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    /* Header */
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .hero img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;   /* Makes the photo circular */
+      border: 4px solid #0d6efd;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .hero h2 {
+      margin-top: 20px;
+      color: #0d6efd;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+    h2 {
+      color: #0d6efd;
+      border-bottom: 2px solid #0d6efd;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      background: white;
+      margin: 8px 0;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    video, iframe {
+      width: 100%;
+      max-width: 600px;
+      margin-top: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header with Menu on Right -->
+<header>
+  <h1>Praveen Choudhary</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#video">Video Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Photo in Circle Center -->
+<div class="hero">
+  <img src="praveen-photo.jpg" alt="Praveen Choudhary Photo">
+  <h2>Final Year | B.Tech CSE | MTIET</h2>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am Praveen Choudhary, a final year Computer Science Engineering student at MTIET.  
+    Passionate about software development, AI/ML, and web technologies.  
+    I enjoy solving real-world problems and building impactful applications.  
+    My goal is to become a skilled full-stack developer and contribute to innovative projects.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>Programming: Python, Java, C++</li>
+    <li>Web Development: HTML, CSS, JavaScript, Django</li>
+    <li>Database: MySQL, MongoDB</li>
+    <li>Tools: Git, GitHub, VS Code</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <ul>
+    <li><b>Online Exam System</b> – Django-based exam portal. <a href="https://github.com/yourusername/online-exam">GitHub Link</a></li>
+    <li><b>Portfolio Website</b> – Personal portfolio using HTML, CSS, JS. <a href="https://github.com/yourusername/portfolio">GitHub Link</a></li>
+    <li><b>Student Management System</b> – Mini project using Python + MySQL. <a href="https://github.com/yourusername/student-mgmt">GitHub Link</a></li>
+  </ul>
+</section>
+
+<section id="video">
+  <h2>Video Resume</h2>
+  <!-- Option 1: Local Video File -->
+  <video controls>
+    <source src="praveen-video-resume.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  
+  <!-- Option 2: YouTube Embed -->
+  <!--
+  <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" 
+          frameborder="0" allowfullscreen></iframe>
+  -->
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: praveenchoudhary@example.com</p>
+  <p>Phone: +91-XXXXXXXXXX</p>
+  <p>LinkedIn: <a href="https://linkedin.com/in/praveenchoudhary">linkedin.com/in/praveenchoudhary</a></p>
+  <p>GitHub: <a href="https://github.com/praveenchoudhary">github.com/praveenchoudhary</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Praveen Choudhary | Portfolio</p>
+</footer>
+
+</body>
+</html>
